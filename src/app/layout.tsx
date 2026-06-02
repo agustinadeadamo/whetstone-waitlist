@@ -16,10 +16,27 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const TITLE = "Whetstone — AI-graded interview prep";
+const DESCRIPTION =
+  "Practice your interview answers out loud and get AI feedback on exactly what you missed. Join the waitlist.";
+
 export const metadata: Metadata = {
-  title: "Whetstone — Practice interview answers, graded by AI",
-  description:
-    "Whetstone grades your interview answers with AI so you practice saying them out loud, get told exactly what you missed, and walk in knowing your answers hold up.",
+  // Base for absolute URLs (og:image, etc.). Update when a custom domain ships.
+  metadataBase: new URL("https://whetstone-waitlist.vercel.app"),
+  title: TITLE,
+  description: DESCRIPTION,
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    type: "website",
+    siteName: "Whetstone",
+    url: "/",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
 };
 
 export default function RootLayout({
